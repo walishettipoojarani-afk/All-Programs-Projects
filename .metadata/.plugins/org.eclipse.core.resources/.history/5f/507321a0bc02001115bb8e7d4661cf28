@@ -1,0 +1,11 @@
+package STREAMS_AllMethods;
+
+public class MatchingMethods {
+
+	public static void main(String[] args)
+	{
+		
+
+	}
+
+}

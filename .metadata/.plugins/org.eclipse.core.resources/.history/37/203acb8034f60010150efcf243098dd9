@@ -1,0 +1,49 @@
+package PracticeHERE;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+
+public class RmvCharsOf2ndIn1stString {
+
+	public static void main(String[] args) 
+	{
+		String str1 = "remember";
+		String str2 = "memo";
+		
+		List<String> arrlist1 = Arrays.asList(str1.split(""));
+		System.out.println(arrlist1);
+		
+		StringBuffer sb = new StringBuffer();
+		
+		for(int i=0; i<arrlist1.size();i++)
+		{
+			if(!str2.contains(arrlist1.get(i)))
+			{
+				sb.append(arrlist1.get(i));
+			}
+		} 
+		System.out.println(sb); 
+		
+		StringBuffer sb1 = new StringBuffer();
+		
+		char[] chararr = str2.toCharArray();
+		List<Character> a = new ArrayList();
+		for(Character value : chararr)
+		{
+			a.add(value);
+			System.out.println(value);
+		}
+		
+		
+		for(int j=0;j<arrlist1.size();j++)
+		{
+			for(int k=0;k<chararr.length;k++)
+			{
+				//if()
+			}
+		}
+	}
+
+}

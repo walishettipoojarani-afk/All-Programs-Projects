@@ -1,0 +1,5 @@
+2026/02/07-23:24:04.926 ce04 Reusing MANIFEST C:\Users\po370287\JavaPrograms\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/MANIFEST-000001
+2026/02/07-23:24:04.946 ce04 Recovering log #3
+2026/02/07-23:24:04.948 ce04 (ignoring error) C:\Users\po370287\JavaPrograms\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/000003.log: dropping 28349 bytes; Corruption: checksum mismatch
+2026/02/07-23:24:04.949 ce04 (ignoring error) C:\Users\po370287\JavaPrograms\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/000003.log: dropping 6 bytes; Corruption: missing start of fragmented record(2)
+2026/02/07-23:24:04.960 ce04 Reusing old log C:\Users\po370287\JavaPrograms\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Session Storage/000003.log 

@@ -1,0 +1,35 @@
+package STREAMS_Map;
+
+import java.util.Arrays;
+import java.util.List;
+
+class employee
+{
+	int empId;
+	String empName;
+	double empSalary;
+	
+	public employee(int empId,String empName,double empSalary)
+	{
+		this.empId=empId;
+		this.empName=empName;
+		this.empSalary=empSalary;
+	}
+}
+
+public class StreamsMap {
+
+	public static void main(String[] args)
+	{
+		List<employee> emplist = Arrays.asList(
+				new employee(101,"Alex",13125),
+				new employee(101,"Peter",33103),
+				new employee(101,"Xavier",10121),
+				new employee(101,"Mischel",50128),
+				new employee(101,"Sirian",92156)
+				);
+		emplist.stream().filter(s->s.empSalary > 20000).forEach(sal->System.out.println(sal.empSalary));
+
+	}
+
+}

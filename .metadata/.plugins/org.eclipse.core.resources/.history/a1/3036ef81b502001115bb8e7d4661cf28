@@ -1,0 +1,18 @@
+package STREAMS_Filter;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
+
+public class ReducemethodUsage {
+
+	public static void main(String[] args) 
+	{
+		List<String> list = Arrays.asList("A","B","C","1","2","3");
+		Optional<String> combinedval = list.stream().reduce((val,combine)->{return combine+val;});
+		combinedval.ifPresent(s->System.out.println(s));
+		combinedval.ifPresent(System.out::println);
+		System.out.println(combinedval.get());
+	}
+
+}

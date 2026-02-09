@@ -1,0 +1,15 @@
+package STREAMS;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class StreamsIntro {
+
+	public static void main(String[] args) 
+	{
+		List<Integer> numlist = Arrays.asList(1,7,9,12,45,64,98,24,11,67,73);
+
+		numlist.stream().filter(s->s%2==0).forEach(System.out::println);
+	}
+
+}

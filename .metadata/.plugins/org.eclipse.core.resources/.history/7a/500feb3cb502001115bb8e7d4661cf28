@@ -1,0 +1,15 @@
+package STREAMS_Filter;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class ReducemethodUsage {
+
+	public static void main(String[] args) 
+	{
+		List<String> list = Arrays.asList("A","B","C","1","2","3");
+		list.stream().reduce(String 3).forEach(System.out::println);
+
+	}
+
+}

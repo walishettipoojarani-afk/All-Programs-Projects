@@ -1,0 +1,32 @@
+package STREAMS_AllMethods;
+
+class student
+{
+	int score;
+	String name;
+	
+	public student(int score,String name)
+	{
+		this.score = score;
+		this.name = name;
+	}
+	public int getScore(int score)
+	{
+		return this.score;
+	}
+	public String getName(String name)
+	{
+		return this.name;
+	}
+	
+
+}
+public class StreamPrallel {
+
+	public static void main(String[] args) 
+	{
+		
+
+	}
+
+}

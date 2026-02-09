@@ -1,0 +1,40 @@
+package STREAMS_AllMethods;
+
+import java.util.Arrays;
+import java.util.List;
+
+class student
+{
+	int score;
+	String name;
+	
+	student(String name,int score)
+	{
+		this.name = name;
+		this.score = score;
+	}
+	public String getName(String name)
+	{
+		return this.name;
+	}
+	public int getScore(int score)
+	{
+		return this.score;
+	}
+
+}
+public class StreamPrallel {
+
+	public static void main(String[] args) 
+	{
+		List<student> studlist = Arrays.asList(new student ("Mia",39),
+											   new student ("Jia",42),
+											   new student ("Harsh",52),
+											   new student ("Kanha",99),
+											   new student ("Radha",88),
+											   new student ("Kalyani",79),
+											   new student ("Kali",50));
+		studlist.stream().filter(s->s.getScore()>=50).forEach(m->System.out.println(m.getName() +" "+ m.getScore()));
+	}
+
+}

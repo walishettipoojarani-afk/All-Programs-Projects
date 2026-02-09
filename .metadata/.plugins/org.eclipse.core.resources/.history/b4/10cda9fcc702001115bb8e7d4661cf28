@@ -1,0 +1,16 @@
+package STREAMS_AllMethods;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.Optional;
+
+public class FindingMethods {
+
+	public static void main(String[] args)
+	{
+		List<String> list = Arrays.asList("one","two","three","four","five");
+		Optional<String> any = list.stream().findAny();
+		System.out.println(any);
+	}
+
+}

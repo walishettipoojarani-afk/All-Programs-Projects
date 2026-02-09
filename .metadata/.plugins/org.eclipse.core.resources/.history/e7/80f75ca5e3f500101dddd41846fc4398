@@ -1,0 +1,48 @@
+package PracticeHERE;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+
+public class RmvCharsOf2ndIn1stString {
+
+	public static void main(String[] args) 
+	{
+		String str1 = "remember";
+		String str2 = "rem";
+		char c='\0';
+		for(int i=0;i<str2.length();i++)
+		{
+			for(int j=0;j<str1.length();j++)
+			{
+				if(str2.charAt(i) == str1.charAt(j))
+				{
+					c = str1.charAt(i);
+					
+				}
+			}
+		}
+		String[] arr1 = str1.split("");
+		String[] arr2 = str2.split("");
+		List<String> arrList1 = Arrays.stream(arr1).collect(Collectors.toList());
+		System.out.println(arrList1);
+		List<String> arrList2 = Arrays.stream(arr2).collect(Collectors.toList());
+		
+		System.out.println(arrList2);
+		String result="";
+		String ch="";
+		for(int i=0;i<str2.length();i++) //r e m
+		{
+			String rem = arrList2.get(i); //r e m
+			for(int j=0;j<str1.length();j++)
+			{
+				String remember = arrList1.get(j);
+				if(rem.contains(remember))
+				{
+					ch = arrList2.get(i);
+				}
+			} result = str1.replaceAll(ch, ""); System.out.println(result);
+		}
+	}
+
+}

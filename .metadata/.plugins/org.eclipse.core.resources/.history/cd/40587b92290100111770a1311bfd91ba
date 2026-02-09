@@ -1,0 +1,26 @@
+package STREAMS;
+
+import java.util.ArrayList;
+import java.util.List;
+
+class product
+{
+	String prod;
+	double price;
+	
+	public product(String prod,double price)
+	{
+		this.prod=prod;
+		this.price=price;
+	}
+}
+public class StreamFilterinsteadHashMap {
+
+	public static void main(String[] args)
+	{
+		List<product> list = new ArrayList<product>();
+		
+
+	}
+
+}

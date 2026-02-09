@@ -1,0 +1,27 @@
+package COLLECTIONS_LIST;
+
+import java.util.ArrayList;
+
+public class ArrayListDemo {
+
+	public static void main(String[] args)
+	{
+		ArrayList<String> list = new ArrayList<>();
+		list.add("poi");
+		list.add("woi");
+		list.add("moi");
+		list.add("koi");
+		list.add("boi");
+		list.add("roi");
+		
+		System.out.println(list); //[poi, woi, moi, koi, boi, roi]
+		list.remove(0);
+		list.remove("moi");
+		System.out.println(list); //[woi, koi, boi, roi]
+
+	System.out.println(list.contains("boi")); //true
+		
+		
+	}
+
+}

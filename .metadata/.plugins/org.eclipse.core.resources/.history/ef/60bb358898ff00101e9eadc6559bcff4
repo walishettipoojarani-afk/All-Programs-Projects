@@ -1,0 +1,19 @@
+package COLLECTIONS_LIST;
+
+import java.util.ArrayList;
+
+public class ArrayListDemo {
+
+	public static void main(String[] args)
+	{
+		ArrayList<String> list = new ArrayList<>();
+		list.add("poi");
+		list.add("woi");
+		list.add("moi");
+		
+		System.out.println(list);
+		list.remove(0);
+		list.remove("moi");
+	}
+
+}
